@@ -1,0 +1,42 @@
+.packaging {
+    .layout {
+        background-color: var(--bgYellow);
+        border-radius: var(--borderMain);
+        padding: 20px;
+
+        .packagingInfo {
+            display: flex;
+            flex-direction: column;
+            gap: 80px;
+
+            .giftText {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+
+                h2 {
+                    font-size: 50px;
+                    margin: 0%;
+                }
+
+                p {
+                    max-width: 500px;
+                    color: var(--secondaryText);
+                    margin: 0%;
+                }
+            }
+        }
+
+        .packageImg {
+            background-color: var(--bgMain);
+            border-radius: var(--borderMain);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            img {
+                height: 300px;
+            }
+        }
+    }
+}
