@@ -15,6 +15,7 @@
                 .itemImg {
                     padding: 20px 40px;
                     border-radius: var(--borderMain);
+                    border: none;
 
                     img {
                         max-width: max-content;
