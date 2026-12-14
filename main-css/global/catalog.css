@@ -7,10 +7,12 @@
             overflow-x: auto;
              scrollbar-color: var(--bgRed) var(--bgPink);
             gap: 10px;
+            scroll-snap-type: x mandatory;
 
             .item {
                 display: flex;
                 flex-direction: column;
+                scroll-snap-align: start;
 
                 .itemImg {
                     padding: 20px 40px;

@@ -3,31 +3,32 @@
         background-color: var(--bgYellow);
         border-radius: var(--borderMain);
         padding: 20px;
+        display: grid;
+        grid-template-areas: 
+        "info img"
+        "button img";
+        grid-template-columns: 1fr 1fr;
 
         .packagingInfo {
+            grid-area: info;
             display: flex;
             flex-direction: column;
-            gap: 80px;
+            gap: 30px;
 
-            .giftText {
-                display: flex;
-                flex-direction: column;
-                gap: 30px;
+            h2 {
+                font-size: 50px;
+                margin: 0%;
+            }
 
-                h2 {
-                    font-size: 50px;
-                    margin: 0%;
-                }
-
-                p {
-                    max-width: 500px;
-                    color: var(--secondaryText);
-                    margin: 0%;
-                }
+            p {
+                max-width: 500px;
+                color: var(--secondaryText);
+                margin: 0%;
             }
         }
 
         .packageImg {
+            grid-area: img;
             background-color: var(--bgMain);
             border-radius: var(--borderMain);
             display: flex;
@@ -37,6 +38,25 @@
             img {
                 height: 300px;
             }
+        }
+
+        .giftButton {
+            grid-area: button;
+            button {
+                @media (max-width:740px) {
+                    width: 100%;
+                }
+            }
+
+        }
+
+        @media (max-width:740px) {
+            grid-template-columns: 1fr;
+            grid-template-areas: 
+            "info"
+            "img"
+            "button";
+            gap: 30px;
         }
     }
 }

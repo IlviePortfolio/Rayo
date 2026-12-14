@@ -3,6 +3,13 @@
     grid-template-columns: repeat(3, 1fr);
     padding-top: 20px;
 
+    @media (max-width:740px) {
+        grid-template-columns: repeat(2, 1fr);
+        border-radius: var(--borderMain);
+        background-color: white;
+        padding: 10px 20px;
+    }
+
     .logo {
         border-radius: 50%;
         padding: 4px;
@@ -15,6 +22,10 @@
         display: flex;
         justify-content: center;
         align-items: center;
+        @media (max-width:740px) {
+             background-color: var(--bgMain);
+                border-radius: 50%;
+        }
     }
 
     .navContainer {
@@ -46,6 +57,10 @@
 
             }
         }
+
+        @media (max-width:740px) {
+            display: none;
+        }
     }
 
     .buttons {
@@ -63,6 +78,10 @@
             border: none;
             color: var(--primaryText);
             background-color: var(--bgPink);
+            @media (max-width:740px) {
+                 color: var(--primaryText);
+                background-color: var(--bgMain);
+            }
 
             &:hover {
                 background-color: var(--pinkHover);
@@ -76,10 +95,6 @@
             img {
                 height: 12px;
             }
-        }
-
-        @media (max-width:740px) {
-            display: none;
         }
     }
 }

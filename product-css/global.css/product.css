@@ -1,9 +1,21 @@
 .productLayout {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
     gap: 10px;
+    grid-template-areas:
+        "selection info"
+        "details info";
+    grid-template-columns: 1fr 1fr;
+
+    @media (max-width: 740px) {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "selection"
+            "info"
+            "details";
+    }
 
     .productSelection {
+        grid-area: selection;
         display: flex;
         flex-direction: column;
         gap: 10px;
@@ -19,74 +31,10 @@
                 height: 300px;
             }
         }
-
-        .productDetails {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-
-
-            .productCare {
-                display: grid;
-                grid-template-columns: repeat(2, 1fr);
-                border-radius: 20px;
-                background-color: var(--bgPink);
-                align-items: center;
-                padding: 10px 20px;
-
-                h2 {
-                    font-size: 16px;
-                     margin: 0;
-                      font-weight: bold;
-                }
-
-                .productButton {
-                    display: flex;
-                    justify-content: flex-end;
-                    height: fit-content;
-                    align-items: center;
-
-                    button {
-                        border-radius: 50%;
-                        background-color: var(--bgRed);
-                        border: none;
-                        color: var(--textAlt);
-                    }
-                }
-            }
-
-            .productDelivery {
-                display: grid;
-                grid-template-columns: repeat(2, 1fr);
-                border-radius: 20px;
-                background-color: var(--bgBlue);
-                 align-items: center;
-                 padding: 10px 20px;
-
-                h2 {
-                    font-size: 16px;
-                   margin: 0;
-                   font-weight: bold;
-                }
-
-                .productButton {
-                    display: flex;
-                    justify-content: flex-end;
-                    height: fit-content;
-                    align-items: center;
-
-                    button {
-                        border-radius: 50%;
-                        background-color: var(--bgRed);
-                        border: none;
-                        color: var(--textAlt);
-                    }
-                }
-            }
-        }
     }
 
     .productInfo {
+        grid-area: info;
         background-color: var(--bgMainAlt);
         border-radius: var(--borderMain);
         padding: 20px;
@@ -150,38 +98,120 @@
                 }
             }
         }
-        .buttons{
+
+        .buttons {
             display: flex;
             gap: 15px;
             align-items: center;
-            .add{
+            @media (max-width:740px) {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .count {
                 display: flex;
                 gap: 10px;
                 padding: 5px 10px;
                 height: fit-content;
                 border-radius: 999px;
                 background-color: var(--bgPink);
-                button{
-                   border: none;
-                   border-radius: 50%;
-                   background-color: var(--bgRed);
-                   color: var(--textAlt);
-                   font-size: 12px;
-                   height: fit-content;
+
+                button {
+                    border: none;
+                    border-radius: 50%;
+                    background-color: var(--bgRed);
+                    color: var(--textAlt);
+                    font-size: 12px;
+                    height: fit-content;
                 }
-                .minus{
+
+                .minus {
                     padding: 1px 6px;
                 }
-                p{
+
+                p {
                     margin-bottom: 0;
                 }
             }
-            .fav{
-                border-radius: 50%;
-                border: none;
-                background-color: var(--bgPink);
-                color: var(--primaryText);
-                padding: 5px 8px;
+
+            .addButtons {
+                display: flex;
+                gap: 15px;
+
+                .fav {
+                    border-radius: 50%;
+                    border: none;
+                    background-color: var(--bgPink);
+                    color: var(--primaryText);
+                    padding: 5px 8px;
+                }
+            }
+
+        }
+    }
+
+    .productDetails {
+        grid-area: details;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+
+        .productCare {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            border-radius: 20px;
+            background-color: var(--bgPink);
+            align-items: center;
+            padding: 10px 20px;
+
+            h2 {
+                font-size: 16px;
+                margin: 0;
+                font-weight: bold;
+            }
+
+            .productButton {
+                display: flex;
+                justify-content: flex-end;
+                height: fit-content;
+                align-items: center;
+
+                button {
+                    border-radius: 50%;
+                    background-color: var(--bgRed);
+                    border: none;
+                    color: var(--textAlt);
+                }
+            }
+        }
+
+        .productDelivery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            border-radius: 20px;
+            background-color: var(--bgBlue);
+            align-items: center;
+            padding: 10px 20px;
+
+            h2 {
+                font-size: 16px;
+                margin: 0;
+                font-weight: bold;
+            }
+
+            .productButton {
+                display: flex;
+                justify-content: flex-end;
+                height: fit-content;
+                align-items: center;
+
+                button {
+                    border-radius: 50%;
+                    background-color: var(--bgRed);
+                    border: none;
+                    color: var(--textAlt);
+                }
             }
         }
     }
