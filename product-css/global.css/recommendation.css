@@ -1,4 +1,7 @@
 .recommendation {
+    h2{
+             font-style: italic;
+        }
     .recommendationItems {
         display: flex;
         overflow-x: auto;

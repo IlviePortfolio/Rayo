@@ -9,8 +9,9 @@
         background-color: white;
         padding: 10px 20px;
     }
-    .logo{
-         border-radius: 50%;
+
+    .logo {
+        border-radius: 50%;
         padding: 4px;
         color: var(--primaryText);
         font-size: 18px;
@@ -21,28 +22,31 @@
         background-color: var(--bgPink);
         width: 25px;
         height: 25px;
-         @media (max-width:740px) {
+
+        @media (max-width:740px) {
             display: none;
-         }
+        }
     }
 
     .mobileLogo {
         display: none;
+
         @media (max-width:740px) {
-           
-        display: flex;
-        font-size: 24px;
-        justify-content: center;
-        align-items: center;
-        font-weight: bold;
-        color: var(--primaryText);
-    }
+
+            display: flex;
+            font-size: 24px;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            color: var(--primaryText);
         }
     }
+}
 
-     .burgerMenu {
-        display: none;
-        @media (max-width:740px) {
+.burgerMenu {
+    display: none;
+
+    @media (max-width:740px) {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -52,76 +56,73 @@
         padding: 4px 8px;
         width: fit-content;
         font-size: 14px;
-        }
     }
+}
 
-    .navContainer {
-        background-color: var(--bgPink);
-        border-radius: 999px;
+.navContainer {
+    background-color: var(--bgPink);
+    border-radius: 999px;
 
+    display: flex;
+    align-items: center;
+    height: fit-content;
+
+    nav {
         display: flex;
-        align-items: center;
-        height: fit-content;
+        gap: 10px;
+        color: var(--primaryText);
+        font-size: 14px;
 
-        nav {
-            display: flex;
-            gap: 20px;
-            color: var(--primaryText);
-            font-size: 14px;
-            padding-right: 10px;
+        a {
+            border-radius: 999px;
+            padding: 8px 10px;
 
-
-            a {
-                padding: 8px 0;
-
-                &:nth-child(-n + 1) {
-                    background-color: var(--bgRed);
-                    color: var(--textAlt);
-                    padding: 8px;
-                    border-radius: 999px;
-                    padding-left: 10px;
-                }
+            &.active,
+            &:hover {
+                background-color: var(--bgRed);
+                color: var(--textAlt);
 
             }
         }
+    }
+
+    @media (max-width:740px) {
+        display: none;
+    }
+}
+
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+
+    button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        border: none;
+        color: var(--primaryText);
+        background-color: var(--bgPink);
 
         @media (max-width:740px) {
-            display: none;
-        }
-    }
-
-    .buttons {
-        display: flex;
-        justify-content: flex-end;
-        gap: 5px;
-
-        button {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            width: 30px;
-            height: 30px;
-            border-radius: 50%;
-            border: none;
             color: var(--primaryText);
-            background-color: var(--bgPink);
-            @media (max-width:740px) {
-                 color: var(--primaryText);
-                background-color: var(--bgMain);
-            }
+            background-color: var(--bgMain);
+        }
 
-            &:hover {
-                background-color: var(--pinkHover);
-                transform: translateY(-2px);
-            }
+        &:hover {
+            background-color: var(--pinkHover);
+            transform: translateY(-2px);
+        }
 
-            &:first-child {
-                font-size: 15px;
-            }
+        &:first-child {
+            font-size: 15px;
+        }
 
-            img {
-                height: 12px;
-            }
+        img {
+            height: 12px;
         }
     }
 }

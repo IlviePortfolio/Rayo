@@ -25,6 +25,7 @@ footer * {
                 h3 {
                     margin: 0%;
                     font-size: 80px;
+                     font-style: italic;
                     @media (max-width:740px) {
                         font-size: 40px;
                     }
