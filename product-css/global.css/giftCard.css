@@ -18,13 +18,22 @@
             h2 {
                 font-size: 50px;
                 margin: 0%;
+                @media (max-width:740px) {
+                    font-size: 45px;
+                }
             }
 
             p {
                 max-width: 500px;
                 color: var(--secondaryText);
                 margin: 0%;
+                @media (max-width:740px) {
+                    font-size: 16px;
+                }
             }
+             @media (max-width:740px) {
+                  gap: 20px;
+                }
         }
 
         .packageImg {

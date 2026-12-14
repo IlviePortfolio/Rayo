@@ -5,14 +5,24 @@
         grid-row: auto;
         gap: 10px;
 
+        #btnControl {
+            display: none;
+        }
+
+        #btnControle:checked+.card>p {
+            visibility: visible;
+        }
+
+        #btnControle:checked+.card>img {
+            visibility: visible;
+        }
+
         .card {
             padding: 10px 20px;
-
-            display: grid;
-            grid-template-columns: 3fr 0.5fr;
             align-items: center;
             gap: 20px;
             border-radius: var(--borderMain);
+
             @media (max-width:550px) {
                 grid-template-columns: 3fr 1fr;
             }
@@ -20,42 +30,50 @@
             .cardInfo {
                 width: 100%;
 
-                h3 {
+                summary {
                     margin-bottom: 10px;
+                    color: var(--primaryText);
+                    font-size: 25px;
                 }
 
-                p {
-                    max-width: 90%;
-                    margin: 0%;
-                    @media (max-width:740px) {
-                        display: -webkit-box;
-                    -webkit-box-orient: vertical;
-                    -webkit-line-clamp: 2;
-                    overflow: hidden;
+                .summaryDetails {
+                    display: grid;
+                   grid-template-columns: 3fr 1fr;
+                   justify-content: center;
+                   align-items: center;
+
+                    p {
+                        margin: 0%;
+
+                        @media (max-width:740px) {
+                            display: -webkit-box;
+                            -webkit-box-orient: vertical;
+                            -webkit-line-clamp: 2;
+                            overflow: hidden;
+                        }
                     }
-                    
-                }
-            }
 
-            .cardImg {
-                height: 100px;
-                border-radius: var(--borderMain);
-                display: flex;
-                justify-content: center;
-                align-items: center;
+                    .cardImg {
+                        height: 100px;
+                        border-radius: var(--borderMain);
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
 
 
-                img {
-                    max-height: 100%;
-                    object-fit: cover;
-                    object-position: center;
-                    display: block;
+                        img {
+                            max-height: 100%;
+                            object-fit: cover;
+                            object-position: center;
+                            display: block;
+                        }
+                    }
                 }
             }
 
             &:nth-child(4n + 2) {
                 background-color: var(--bgYellow);
-
+              
                 .cardImg {
                     background-color: var(--bgRed);
                 }
@@ -72,6 +90,7 @@
             &:nth-child(4n + 4) {
                 background-color: var(--bgRed);
 
+                summary,
                 h3,
                 p {
                     color: var(--textAlt);

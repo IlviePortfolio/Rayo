@@ -64,11 +64,8 @@
                         display: flex;
                         justify-content: center;
                         align-items: center;
-                        background-color: var(--bgMain);
-
-                        img {
-                            height: 13px;
-                        }
+                        background-color: var(--bgRed);
+                        color: var(--textAlt);
                     }
                 }
             }

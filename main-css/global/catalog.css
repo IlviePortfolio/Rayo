@@ -5,7 +5,7 @@
         .catalogItems {
             display: flex;
             overflow-x: auto;
-             scrollbar-color: var(--bgRed) var(--bgPink);
+            scrollbar-color: var(--bgRed) var(--bgPink);
             gap: 10px;
             scroll-snap-type: x mandatory;
 
@@ -35,7 +35,7 @@
                     align-items: center;
 
                     .infoText {
-                        
+
                         .infoHeading {
                             display: flex;
                             gap: 10px;
@@ -47,20 +47,21 @@
 
                             span {
                                 color: var(--primaryText);
-                            }  
+                            }
                         }
-                         p{
-                                font-size: 12px;
-                                margin: 0;
+
+                        p {
+                            font-size: 12px;
+                            margin: 0;
                         }
-                       
+
                     }
 
                     .itemButton {
                         display: flex;
                         justify-content: flex-end;
-                       
-                        
+
+
                         button {
                             height: 25px;
                             width: 25px;
@@ -69,10 +70,8 @@
                             display: flex;
                             justify-content: center;
                             align-items: center;
-                             background-color: var(--bgMain);
-                            img {
-                                height: 13px;
-                            }
+                            background-color: var(--bgRed);
+                            color: var(--textAlt);
                         }
                     }
                 }
@@ -110,7 +109,7 @@
         .catalogButton {
             display: flex;
             justify-content: flex-end;
-            
+
         }
     }
 

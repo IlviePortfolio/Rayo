@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rayo</title>
     <link rel="stylesheet" href="./main-css/styles.css">
+    <link rel="stylesheet" href="./font-css/css/all.min.css">
     <script type="module" src="./script/main.js"></script>
 </head>
 
@@ -14,8 +15,11 @@
         <div class="globalContainer">
             <div class="splitLayout">
                 <div class="mobileHeading">
+                    <div class="burgerMenu">
+                        <span><i class="fa-solid fa-bars"></i></span>
+                    </div>
                     <div class="logo">
-                        <span>r</span>
+                        <span>Rayo</span>
                     </div>
                     <div class="navContainer">
                         <nav>
@@ -30,13 +34,16 @@
                     <div class="buttons">
                         <button>⌕</button>
                         <button>❤︎⁠</button>
-                        <button><img src="./images/redCart.png"></button>
+                        <button><i class="fa-solid fa-cart-shopping"></i></button>
                     </div>
                 </div>
                 <div class="firstContainer">
                     <div class="heading">
                         <div class="logo">
                             <span>r</span>
+                        </div>
+                        <div class="burgerMenu">
+                            <span><i class="fa-solid fa-bars"></i></span>
                         </div>
                         <div class="navContainer">
                             <nav>
@@ -62,7 +69,7 @@
                     <div class="buttons">
                         <button>⌕</button>
                         <button>❤︎⁠</button>
-                        <button><img src="./images/redCart.png"></button>
+                        <button><i class="fa-solid fa-cart-shopping"></i></button>
                     </div>
                     <div class="collection">
                         <img src="./images/roundChair.png">
@@ -97,7 +104,7 @@
                                 <p>It's a Lamp.</p>
                             </div>
                             <div class="itemButton">
-                                <button><img src="./images/redCart.png"></button>
+                                <button><i class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </article>
@@ -114,7 +121,7 @@
                                 <p>It's a Lamp.</p>
                             </div>
                             <div class="itemButton">
-                                <button><img src="./images/redCart.png"></button>
+                                <button><i class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </article>
@@ -131,7 +138,7 @@
                                 <p>It's a Lamp.</p>
                             </div>
                             <div class="itemButton">
-                                <button><img src="./images/redCart.png"></button>
+                                <button><i class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </article>
@@ -148,7 +155,7 @@
                                 <p>It's a Lamp.</p>
                             </div>
                             <div class="itemButton">
-                                <button><img src="./images/redCart.png"></button>
+                                <button><i class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </article>
@@ -165,7 +172,7 @@
                                 <p>It's a Lamp.</p>
                             </div>
                             <div class="itemButton">
-                                <button><img src="./images/redCart.png"></button>
+                                <button><i class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </article>
@@ -182,7 +189,7 @@
                                 <p>It's a Lamp.</p>
                             </div>
                             <div class="itemButton">
-                                <button><img src="./images/redCart.png"></button>
+                                <button><i class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </article>
@@ -199,7 +206,7 @@
                                 <p>It's a Lamp.</p>
                             </div>
                             <div class="itemButton">
-                                <button><img src="./images/redCart.png"></button>
+                                <button><i class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </article>
@@ -235,24 +242,30 @@
             <div class="globalContainer">
                 <div class="cardLayout">
                     <h2>Categories</h2>
+                    <input type="checkbox" id="btnControl" />
                     <div class="card">
-                        <div class="cardInfo">
-                            <h3>Table lamps</h3>
-                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos aspernatur aut
-                                consectetur!
-                                Voluptates eos eius, soluta blanditiis illum culpa id, aliquam eveniet nisi facilis ab
-                                et
-                                esse fugiat iure sint. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                                Molestias
-                                impedit nesciunt odit, asperiores distinctio est deleniti qui!</p>
-                        </div>
-                        <div class="cardImg">
-                            <img src="./images/orangeLamp.png">
-                        </div>
+                        <details class="cardInfo">
+                            <summary>Table lamps</summary>
+                            <div class="summaryDetails">
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos aspernatur aut
+                                    consectetur!
+                                    Voluptates eos eius, soluta blanditiis illum culpa id, aliquam eveniet nisi facilis
+                                    ab
+                                    et
+                                    esse fugiat iure sint. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Molestias
+                                    impedit nesciunt odit, asperiores distinctio est deleniti qui!</p>
+                                <div class="cardImg">
+                                    <img src="./images/orangeLamp.png">
+                                </div>
+                            </div>
+                        </details>
+
                     </div>
                     <div class="card">
-                        <div class="cardInfo">
-                            <h3>Furniture</h3>
+                        <details class="cardInfo">
+                            <summary>Furniture</summary>
+                            <div class="summaryDetails">
                             <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos aspernatur aut
                                 consectetur!
                                 Voluptates eos eius, soluta blanditiis illum culpa id, aliquam eveniet nisi facilis ab
@@ -260,14 +273,17 @@
                                 esse fugiat iure sint. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                                 Molestias
                                 impedit nesciunt odit, asperiores distinctio est deleniti qui!</p>
-                        </div>
-                        <div class="cardImg">
-                            <img src="./images/sofa.png">
-                        </div>
+                            <div class="cardImg">
+                                <img src="./images/sofa.png">
+                            </div>
+                            </div>
+                        </details>
+
                     </div>
                     <div class="card">
-                        <div class="cardInfo">
-                            <h3>Décor</h3>
+                        <details class="cardInfo">
+                            <summary>Décor</summary>
+                            <div class="summaryDetails">
                             <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos aspernatur aut
                                 consectetur!
                                 Voluptates eos eius, soluta blanditiis illum culpa id, aliquam eveniet nisi facilis ab
@@ -275,14 +291,17 @@
                                 esse fugiat iure sint. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                                 Molestias
                                 impedit nesciunt odit, asperiores distinctio est deleniti qui!</p>
-                        </div>
-                        <div class="cardImg">
-                            <img src="./images/orangeTable.png">
-                        </div>
+                            <div class="cardImg">
+                                <img src="./images/orangeTable.png">
+                            </div>
+                            </div>
+                        </details>
+
                     </div>
                     <div class="card">
-                        <div class="cardInfo">
-                            <h3>Accents</h3>
+                        <details class="cardInfo">
+                            <summary>Accents</summary>
+                            <div class="summaryDetails">
                             <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos aspernatur aut
                                 consectetur!
                                 Voluptates eos eius, soluta blanditiis illum culpa id, aliquam eveniet nisi facilis ab
@@ -290,10 +309,12 @@
                                 esse fugiat iure sint. Lorem ipsum dolor sit amet consectetur adipisicing elit.
                                 Molestias
                                 impedit nesciunt odit, asperiores distinctio est deleniti qui!</p>
-                        </div>
-                        <div class="cardImg">
-                            <img src="./images/redLamp.png">
-                        </div>
+                            <div class="cardImg">
+                                <img src="./images/redLamp.png">
+                            </div>
+                            </div>
+                        </details>
+
                     </div>
                 </div>
             </div>
