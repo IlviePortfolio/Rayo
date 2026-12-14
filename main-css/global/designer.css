@@ -17,11 +17,24 @@
         .designerInfo {
             display: grid;
             grid-template-rows: 0.5fr 1fr;
-            gap: 10px;
+            gap: 50px;
+            @media (max-width:740px) {
+                gap: 30px;
+            }
 
             .designerText {
+                h2{
+                    margin-bottom: 30px;
+                    @media (max-width:740px) {
+                font-size: 30px;
+            }
+                }
                 p {
                     color: var(--secondaryText);
+                    @media (max-width:740px) {
+                font-size: 16px;
+                margin-bottom: 0;
+            }
                 }
             }
 
@@ -29,7 +42,7 @@
                 background-color: var(--bgMain);
                 border-radius: var(--borderMain);
                 max-width: 100%;
-                max-height: 305px;
+                max-height: 210px;
                 display: grid;
                 grid-template-columns: repeat(2, 1fr);
                 gap: 10px;

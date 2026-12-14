@@ -78,6 +78,9 @@ header {
                     font-size: 15px;
                 }
             }
+            .primaryButton{
+                padding: 7px 50px;
+            }
         }
     }
 

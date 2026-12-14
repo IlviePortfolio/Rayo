@@ -12,6 +12,9 @@ body {
 header,
 section {
     margin-bottom: 80px;
+    @media (max-width:740px) {
+        margin-bottom: 30px;
+    }
 }
 
 a,
